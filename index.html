@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRAWHELP — Jasa Responden Kuisioner & Joki Rapihin Dokumen</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Glow Neon -->
+    <div class="bg-glow-blue"></div>
+    <div class="bg-glow-pink"></div>
+
+    <!-- Header Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">STRAW<span>HELP</span></a>
+            <nav class="nav-links">
+                <a href="#layanan">Pricelist</a>
+                <a href="#review">Review & Rating</a>
+                <a href="#pembayaran">Pembayaran</a>
+            </nav>
+            <a href="https://wa.me/6288705786073?text=Halo%20Admin%20STRAWHELP,%20saya%20mau%20konsultasi%20order" target="_blank" class="nav-wa-btn">
+                <span>💬 Chat Admin WA</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-top-badges">
+                <span class="hero-badge">✨ Responden Valid & Joki Dokumen Rapi</span>
+                <a href="#review" class="hero-rating-pill" id="heroRatingPill">
+                    ★ <strong id="heroRatingScore">5.0</strong> / 5.0 (<span id="heroRatingCount">4</span> Ulasan)
+                </a>
+            </div>
+            <h1>Solusi Cepat Kuisioner Riset & Perapihan File Tugas</h1>
+            <p>Bantu sebar kuisioner (Skala, Essay, Mix) dengan tarif transparan per responden serta jasa ngerapihin file Excel, Word, dan PPT siap kumpul.</p>
+            <div class="hero-btns">
+                <a href="#layanan" class="btn-primary">Pilih & Hitung Layanan</a>
+                <a href="#review" class="btn-secondary">Lihat Review Pelanggan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="layanan" class="services-section">
+        <div class="section-header">
+            <h2>Pricelist Layanan STRAWHELP</h2>
+            <p>Pilih kategori, atur jumlah soal, responden, serta tempel link kuisioner langsung di dalam kartu</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua Layanan</button>
+                <button class="filter-btn" data-filter="kuisioner">Kuisioner</button>
+                <button class="filter-btn" data-filter="joki">Joki Tugas Dokumen</button>
+            </div>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+            
+            <!-- Card 1: Skala Only -->
+            <div class="service-card kuisioner-card" data-category="kuisioner" data-paket="Skala Only">
+                <div>
+                    <div class="card-badge pink">Kuisioner • Skala Only</div>
+                    <h3>Kuisioner Skala Likert / Pilihan</h3>
+                    <p class="card-desc">Cocok untuk kuisioner penelitian kuantitatif dengan pilihan skala jawaban.</p>
+                    <div class="price">Mulai Rp 400 <span>/ responden</span></div>
+
+                    <div class="inline-calc">
+                        <div class="mini-field">
+                            <label>Pilih Jumlah Soal</label>
+                            <select class="soal-select">
+                                <option value="400" data-soal="1 - 27 Soal">1 – 27 Soal (Rp 400/resp)</option>
+                                <option value="600" data-soal="28 - 47 Soal">28 – 47 Soal (Rp 600/resp)</option>
+                                <option value="800" data-soal="48 - 67 Soal">48 – 67 Soal (Rp 800/resp)</option>
+                                <option value="1000" data-soal="68 - 87 Soal">68 – 87 Soal (Rp 1.000/resp)</option>
+                                <option value="1200" data-soal="88 - 107 Soal">88 – 107 Soal (Rp 1.200/resp)</option>
+                            </select>
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Jumlah Responden</label>
+                            <input type="number" class="resp-input" min="1" value="50" placeholder="Contoh: 50">
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Biaya Tambahan (Opsional)</label>
+                            <div class="mini-addons">
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Deadline Urgent (+Rp 200/resp)">
+                                    <span>Deadline Urgent</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="300" data-label="Pengerjaan Bertahap (+Rp 300/resp)">
+                                    <span>Pengerjaan bertahap</span>
+                                    <strong>+300/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Rekam Email/Form Sekali Isi (+Rp 200/resp)">
+                                    <span>Rekam email/form sekali isi</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Salin Jawaban (+Rp 200/resp)">
+                                    <span>Salin jawaban</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Link Kuisioner (Google Form / dll)</label>
+                            <input type="url" class="link-input" placeholder="https://forms.gle/...">
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Request / Kriteria Responden (Opsional)</label>
+                            <textarea class="request-input" rows="2" placeholder="Contoh: Mahasiswa usia 18-24 th, domisili Bali, selesai hari ini..."></textarea>
+                        </div>
+
+                        <div class="mini-result">
+                            <div class="mini-rate-info">
+                                Tarif: <span class="per-resp-text">Rp 400</span>/resp &times; <span class="count-resp-text">50</span> resp
+                            </div>
+                            <div class="mini-total-row">
+                                <span>Estimasi Total</span>
+                                <strong class="card-total-text">Rp 20.000</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-order order-kuisioner-btn">
+                    Pesan Skala Only via WA 🚀
+                </button>
+            </div>
+
+            <!-- Card 2: Essay Only -->
+            <div class="service-card kuisioner-card" data-category="kuisioner" data-paket="Essay Only">
+                <div>
+                    <div class="card-badge pink">Kuisioner • Essay Only</div>
+                    <h3>Kuisioner Isian Singkat / Essay</h3>
+                    <p class="card-desc">Jawaban essay natural, relevan dengan konteks pertanyaan, dan tidak asal ketik.</p>
+                    <div class="price">Mulai Rp 400 <span>/ responden</span></div>
+
+                    <div class="inline-calc">
+                        <div class="mini-field">
+                            <label>Pilih Jumlah Soal</label>
+                            <select class="soal-select">
+                                <option value="400" data-soal="1 - 5 Soal">1 – 5 Soal (Rp 400/resp)</option>
+                                <option value="600" data-soal="6 - 10 Soal">6 – 10 Soal (Rp 600/resp)</option>
+                                <option value="800" data-soal="11 - 20 Soal">11 – 20 Soal (Rp 800/resp)</option>
+                                <option value="1000" data-soal="21 - 30 Soal">21 – 30 Soal (Rp 1.000/resp)</option>
+                                <option value="1200" data-soal="31 - 40 Soal">31 – 40 Soal (Rp 1.200/resp)</option>
+                            </select>
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Jumlah Responden</label>
+                            <input type="number" class="resp-input" min="1" value="50" placeholder="Contoh: 50">
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Biaya Tambahan (Opsional)</label>
+                            <div class="mini-addons">
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Deadline Urgent (+Rp 200/resp)">
+                                    <span>Deadline Urgent</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="300" data-label="Pengerjaan Bertahap (+Rp 300/resp)">
+                                    <span>Pengerjaan bertahap</span>
+                                    <strong>+300/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Rekam Email/Form Sekali Isi (+Rp 200/resp)">
+                                    <span>Rekam email/form sekali isi</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Salin Jawaban (+Rp 200/resp)">
+                                    <span>Salin jawaban</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Link Kuisioner (Google Form / dll)</label>
+                            <input type="url" class="link-input" placeholder="https://forms.gle/...">
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Request / Kriteria Responden (Opsional)</label>
+                            <textarea class="request-input" rows="2" placeholder="Contoh: Jawaban min. 1 kalimat, target pengguna e-commerce..."></textarea>
+                        </div>
+
+                        <div class="mini-result">
+                            <div class="mini-rate-info">
+                                Tarif: <span class="per-resp-text">Rp 400</span>/resp &times; <span class="count-resp-text">50</span> resp
+                            </div>
+                            <div class="mini-total-row">
+                                <span>Estimasi Total</span>
+                                <strong class="card-total-text">Rp 20.000</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-order order-kuisioner-btn">
+                    Pesan Essay Only via WA 🚀
+                </button>
+            </div>
+
+            <!-- Card 3: Mix -->
+            <div class="service-card kuisioner-card" data-category="kuisioner" data-paket="Mix (Skala + Essay)">
+                <div>
+                    <div class="card-badge pink">Kuisioner • Mix</div>
+                    <h3>Kuisioner Campuran (Skala + Essay)</h3>
+                    <p class="card-desc">Kombinasi pertanyaan skala dan uraian essay dalam satu form penelitian.</p>
+                    <div class="price">Mulai Rp 600 <span>/ responden</span></div>
+
+                    <div class="inline-calc">
+                        <div class="mini-field">
+                            <label>Pilih Jumlah Soal</label>
+                            <select class="soal-select">
+                                <option value="600" data-soal="1 - 27 Soal">1 – 27 Soal (Rp 600/resp)</option>
+                                <option value="800" data-soal="28 - 47 Soal">28 – 47 Soal (Rp 800/resp)</option>
+                                <option value="1000" data-soal="48 - 67 Soal">48 – 67 Soal (Rp 1.000/resp)</option>
+                                <option value="1200" data-soal="68 - 87 Soal">68 – 87 Soal (Rp 1.200/resp)</option>
+                                <option value="1400" data-soal="88 - 107 Soal">88 – 107 Soal (Rp 1.400/resp)</option>
+                            </select>
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Jumlah Responden</label>
+                            <input type="number" class="resp-input" min="1" value="50" placeholder="Contoh: 50">
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Biaya Tambahan (Opsional)</label>
+                            <div class="mini-addons">
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Deadline Urgent (+Rp 200/resp)">
+                                    <span>Deadline Urgent</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="300" data-label="Pengerjaan Bertahap (+Rp 300/resp)">
+                                    <span>Pengerjaan bertahap</span>
+                                    <strong>+300/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Rekam Email/Form Sekali Isi (+Rp 200/resp)">
+                                    <span>Rekam email/form sekali isi</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                                <label class="mini-addon-item">
+                                    <input type="checkbox" class="addon-check" value="200" data-label="Salin Jawaban (+Rp 200/resp)">
+                                    <span>Salin jawaban</span>
+                                    <strong>+200/resp</strong>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Link Kuisioner (Google Form / dll)</label>
+                            <input type="url" class="link-input" placeholder="https://forms.gle/...">
+                        </div>
+
+                        <div class="mini-field">
+                            <label>Request / Kriteria Responden (Opsional)</label>
+                            <textarea class="request-input" rows="2" placeholder="Contoh: Isi 20 responden per hari, usia 20-30 tahun..."></textarea>
+                        </div>
+
+                        <div class="mini-result">
+                            <div class="mini-rate-info">
+                                Tarif: <span class="per-resp-text">Rp 600</span>/resp &times; <span class="count-resp-text">50</span> resp
+                            </div>
+                            <div class="mini-total-row">
+                                <span>Estimasi Total</span>
+                                <strong class="card-total-text">Rp 30.000</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-order order-kuisioner-btn">
+                    Pesan Paket Mix via WA 🚀
+                </button>
+            </div>
+
+            <!-- Card 4: Joki Excel -->
+            <div class="service-card" data-category="joki">
+                <div>
+                    <div class="card-badge blue">Joki Tugas • Excel</div>
+                    <h3>Ngerapihin File Microsoft Excel</h3>
+                    <p class="card-desc">Rapihin tabel data mentah, tabulasi kuisioner, rumus dasar, dan format siap cetak.</p>
+                    <div class="price">Konsultasi <span>/ per file</span></div>
+                    <ul class="features-list">
+                        <li>✓ Rapihin Tabulasi Data & Kolom</li>
+                        <li>✓ Perbaikan Rumus (SUM, IF, VLOOKUP, dll)</li>
+                        <li>✓ Styling Tabel & Grafik Rapi</li>
+                        <li>✓ Gratis Revisi Format</li>
+                    </ul>
+                </div>
+                <button class="btn-order btn-blue" onclick="orderJokiFile('Joki Ngerapihin File Excel')">
+                    Pesan Joki Excel via WA 💬
+                </button>
+            </div>
+
+            <!-- Card 5: Joki Word -->
+            <div class="service-card" data-category="joki">
+                <div>
+                    <div class="card-badge blue">Joki Tugas • Word</div>
+                    <h3>Ngerapihin File Microsoft Word</h3>
+                    <p class="card-desc">Formatting skripsi, makalah, laporan, margin, spasi, hingga daftar isi otomatis.</p>
+                    <div class="price">Konsultasi <span>/ per file</span></div>
+                    <ul class="features-list">
+                        <li>✓ Margin, Font & Spasi Sesuai Pedoman</li>
+                        <li>✓ Daftar Isi, Tabel & Gambar Otomatis</li>
+                        <li>✓ Penomoran Halaman Romawi & Angka</li>
+                        <li>✓ Rapihin Typo & Tata Letak</li>
+                    </ul>
+                </div>
+                <button class="btn-order btn-blue" onclick="orderJokiFile('Joki Ngerapihin File Word')">
+                    Pesan Joki Word via WA 💬
+                </button>
+            </div>
+
+            <!-- Card 6: Joki PPT -->
+            <div class="service-card" data-category="joki">
+                <div>
+                    <div class="card-badge blue">Joki Tugas • PowerPoint</div>
+                    <h3>Ngerapihin Slide Presentasi (PPT)</h3>
+                    <p class="card-desc">Ubah materi padat menjadi slide presentasi sidang atau tugas kuliah yang enak dibaca.</p>
+                    <div class="price">Konsultasi <span>/ per file</span></div>
+                    <ul class="features-list">
+                        <li>✓ Layout Bersih & Tidak Penuh Teks</li>
+                        <li>✓ Visual Ikon, Bagan & Poin Penting</li>
+                        <li>✓ Siap untuk Sidang / Presentasi Kelas</li>
+                        <li>✓ File PPTX Editable + PDF</li>
+                    </ul>
+                </div>
+                <button class="btn-order btn-blue" onclick="orderJokiFile('Joki Ngerapihin File PPT')">
+                    Pesan Joki PPT via WA 💬
+                </button>
+            </div>
+
+        </div>
+
+        <!-- ================= SECTION REVIEW & RATING WEBSITE ================= -->
+        <section id="review" class="review-section">
+            <div class="section-header">
+                <span class="card-badge pink">Testimoni Pelanggan</span>
+                <h2>Rating Website & Review Pemesan</h2>
+                <p>Rating dihitung langsung dari penilaian pelanggan yang telah memesan jasa STRAWHELP</p>
+            </div>
+
+            <div class="review-layout">
+                <!-- Ringkasan Rating Website + Form Tulis Review -->
+                <div class="review-sidebar">
+                    <div class="rating-overview-card">
+                        <div class="rating-big-score" id="avgRatingText">5.0</div>
+                        <div class="rating-stars-display" id="avgStarsDisplay">★★★★★</div>
+                        <p class="rating-total-label">Berdasarkan <strong id="totalReviewCount">4</strong> ulasan pemesan</p>
+
+                        <div class="rating-bars" id="ratingBars"></div>
+                    </div>
+
+                    <div class="review-form-card">
+                        <div class="verify-status-banner" id="verifyStatusBanner">
+                            🔒 Khusus pemesan yang sudah order via WhatsApp
+                        </div>
+                        <h3>Tulis Review Kamu</h3>
+                        <form id="reviewForm">
+                            <div class="mini-field">
+                                <label>Nama / Inisial Pemesan</label>
+                                <input type="text" id="reviewerName" required placeholder="Contoh: Ayu Lestari">
+                            </div>
+
+                            <div class="mini-field">
+                                <label>4 Digit Terakhir No. WA / Kode Order</label>
+                                <input type="text" id="reviewerOrderCode" required placeholder="Contoh: 7890 (untuk verifikasi)">
+                            </div>
+
+                            <div class="mini-field">
+                                <label>Layanan yang Dipesan</label>
+                                <select id="reviewerService">
+                                    <option value="Kuisioner Skala Only">Kuisioner Skala Only</option>
+                                    <option value="Kuisioner Essay Only">Kuisioner Essay Only</option>
+                                    <option value="Kuisioner Mix (Skala + Essay)">Kuisioner Mix (Skala + Essay)</option>
+                                    <option value="Joki Ngerapihin File Excel">Joki Ngerapihin File Excel</option>
+                                    <option value="Joki Ngerapihin File Word">Joki Ngerapihin File Word</option>
+                                    <option value="Joki Ngerapihin File PPT">Joki Ngerapihin File PPT</option>
+                                </select>
+                            </div>
+
+                            <div class="mini-field">
+                                <label>Beri Rating Bintang (Klik untuk mengubah)</label>
+                                <div class="star-picker-wrap">
+                                    <div class="star-picker" id="starPicker">
+                                        <button type="button" class="star-btn active" data-star="1" aria-label="1 Bintang">★</button>
+                                        <button type="button" class="star-btn active" data-star="2" aria-label="2 Bintang">★</button>
+                                        <button type="button" class="star-btn active" data-star="3" aria-label="3 Bintang">★</button>
+                                        <button type="button" class="star-btn active" data-star="4" aria-label="4 Bintang">★</button>
+                                        <button type="button" class="star-btn active" data-star="5" aria-label="5 Bintang">★</button>
+                                    </div>
+                                    <span class="star-label-text" id="starLabelText">5 / 5 — Sangat Puas</span>
+                                </div>
+                            </div>
+
+                            <div class="mini-field">
+                                <label>Pesan Ulasan</label>
+                                <textarea id="reviewerMessage" rows="3" required placeholder="Ceritakan pengalamanmu pesan kuisioner atau rapihin dokumen di STRAWHELP..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-order">Kirim Ulasan & Update Rating ⭐</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Daftar Ulasan Publik yang Bisa Dibaca Semua Pengunjung -->
+                <div class="review-feed-wrap">
+                    <div class="review-feed-head">
+                        <h3>Ulasan Terbaru dari Pemesan</h3>
+                        <span class="verified-tag">✓ Verified Order</span>
+                    </div>
+                    <div class="review-list" id="reviewList"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metode Pembayaran -->
+        <div id="pembayaran" class="payment-section">
+            <h3>Metode Pembayaran Resmi</h3>
+            <p>Transaksi aman, cepat, dan mudah melalui e-wallet & transfer bank pilihan:</p>
+            <div class="payment-badges">
+                <div class="pay-pill">QRIS (Semua E-Wallet & M-Banking)</div>
+                <div class="pay-pill">DANA</div>
+                <div class="pay-pill">SeaBank</div>
+                <div class="pay-pill">ShopeePay</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 STRAWHELP — Layanan Responden Kuisioner & Joki Rapihin Dokumen.</p>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
